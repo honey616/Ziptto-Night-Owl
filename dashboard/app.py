@@ -440,7 +440,7 @@ hr {
     left: auto !important;
     top: auto !important;
     right: 24px !important;
-    bottom: 94px !important;
+    bottom: 164px !important;
     width: min(440px, calc(100vw - 32px)) !important;
     min-width: 0 !important;
     max-height: min(590px, calc(100vh - 125px)) !important;
@@ -458,7 +458,7 @@ hr {
     left: auto !important;
     top: auto !important;
     right: 24px !important;
-    bottom: 20px !important;
+    bottom: 90px !important;
     width: 60px !important;
     min-width: 60px !important;
     max-width: 60px !important;
@@ -569,11 +569,11 @@ hr {
 @media (max-width: 600px) {
     .st-key-chat_panel {
         right: 12px !important;
-        bottom: 86px !important;
+        bottom: 154px !important;
         width: calc(100vw - 24px) !important;
         max-height: calc(100vh - 105px) !important;
     }
-    .st-key-chat_toggle { right: 16px !important; bottom: 14px !important; }
+    .st-key-chat_toggle { right: 16px !important; bottom: 82px !important; }
 }
 
 </style>
