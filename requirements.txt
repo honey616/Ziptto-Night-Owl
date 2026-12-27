@@ -8,4 +8,8 @@ openpyxl>=3.1.0
 jupyter>=1.0.0
 ipykernel>=6.29.0
 python-dateutil>=2.9.0
+<<<<<<< Updated upstream
 scipy>=1.13.0
+=======
+scipy>=1.13.0
+>>>>>>> Stashed changes
